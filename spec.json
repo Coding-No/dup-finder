@@ -1,0 +1,17 @@
+{
+  "slug": "dup-finder",
+  "title": "dup-finder",
+  "description": "Cari file duplikat di folder pakai hash isi (dua tahap: kelompok per ukuran lalu hash penuh). Bisa tulis daftar salinan berlebih, tapi nol pernah menghapus sendiri. Murni Python stdlib.",
+  "topics": [
+    "cli",
+    "python",
+    "dedupe",
+    "storage",
+    "filesystem",
+    "sysadmin",
+    "disk-cleanup"
+  ],
+  "license": "MIT",
+  "test_cmd": "python3 -m pytest -q",
+  "run_cmd": "python3 main.py --demo"
+}
